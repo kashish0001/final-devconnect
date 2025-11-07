@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "npm run server & npm run client",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
